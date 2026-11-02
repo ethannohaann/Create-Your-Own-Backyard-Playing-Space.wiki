@@ -1,0 +1,7 @@
+Picture having a place of your own to practice your shots, challenge friends, and enjoy active family time without ever leaving home. A well-designed outdoor basketball court can turn an ordinary backyard into an inviting recreational space for players of every skill level.
+
+Choosing the right court flooring is a key part of creating a comfortable place to play. Modular sports tiles are a practical alternative to bare concrete, offering an organized surface with built-in basketball markings. Their interlocking design also makes installation more manageable for homeowners taking on a do-it-yourself project.
+
+We offer a 30-by-30-foot basketball half-court flooring kit made for indoor or outdoor use over suitable hard surfaces. The kit includes perforated polypropylene tiles, painted court lines, and a choice of color combinations. The textured playing surface is built to give good traction, while the perforations allow air and water to move through the flooring.
+
+Whether you want to sharpen your game, host friendly matches with the neighbors, or create an active space for the family, a home court makes recreation far more convenient. Before installing, measure the available area carefully and make sure the surface underneath suits the flooring system. Explore our [Outdoor basketball courts](https://modutile.com/product/30x30-basketball-half-court-floor-kit-outdoor-indoor/) flooring to find a modular way to build a personalized basketball space at home.
